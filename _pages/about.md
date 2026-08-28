@@ -27,14 +27,14 @@ Our recent research topics include:
 - Cloud-edge and Heterogeneous Collaboration for Multimodal Generation.
 - Efficient Inference and Optimization of Foundation Models, including:
   - Video Generation Models,
-  - Vision-Language-Action (VLA) Models,
+  - Embodied Intelligence Systems, including Vision-Language-Action (VLA) Models,
   - World Models,
 
 ---
 
 Selected Recent Publications
 ===
-See Full List [HERE](/publications)
+See Full List [HERE]({{ site.baseurl }}/publications/)
 
 - <strong>[DAC '26]</strong> <sup>†</sup> <em>Z. Zheng, Z. Mao, M. Li, J. Chen, X. Sun, Z. Zhang, D. Cao, H. Mei and X. Chen</em>. “KERV: Kinematic-Rectified Speculative Decoding for Embodied VLA Models” <em>in Proceedings of the Design Automation Conference</em>, to appear, 2026.  
 - <strong>[DAC '26]</strong> <sup>†</sup> <em>M. Li, K. Li, Y. Liu, J. Chen, Z. Zheng, Y. Wu, X. Chen</em>. “MIRAGE: Runtime Scheduling for Multi-Vector Image Retrieval with Hierarchical Decomposition” <em>in Proceedings of the Design Automation Conference</em>, to appear, 2026.  

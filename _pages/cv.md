@@ -47,7 +47,7 @@ Professional Experiences
 Publications
 ======
 
-See [Full List Here](/publications)
+See [Full List Here]({{ site.baseurl }}/publications/)
 
 
 Awards and Honors
@@ -95,4 +95,4 @@ Professional Services
 ======
 > Coming Soon...
 
-*[Full Resume](/files/ResumeXC.pdf)*
+*[Full Resume]({{ site.baseurl }}/files/ResumeXC.pdf)*

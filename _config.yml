@@ -12,9 +12,9 @@ title                    : "IF-Lab"
 title_separator          : "-"
 name                     : &name "IF-Lab"
 description              : &description "Prof. Xiang Chen's Lab rebuilt @ PKU"
-url                      : https://if-lab-pku.github.io/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "IF-LAB-PKU/if-lab-pku.github.io"
+url                      : https://lusunn111.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+baseurl                  : "/iflab-homepage-classic" # the subpath of your site, e.g. "/blog"
+repository               : "lusunn111/iflab-homepage-classic"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -162,6 +162,9 @@ exclude:
   - Gruntfile.js
   - LICENSE
   - README
+  - README.md
+  - CONTRIBUTING.md
+  - UPSTREAM.md
   - Rakefile
   - assets/js/_main.js
   - assets/js/plugins
@@ -171,6 +174,11 @@ exclude:
   - log
   - node_modules
   - package.json
+  - markdown_generator
+  - scripts
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap
   - tmp
   - vendor
 keep_files:

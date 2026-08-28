@@ -15,9 +15,9 @@
 <div class="{{ include.type | default: "list" }}__item" style="display: flex; margin-top: 2rem;">
   <div>
     {% if post.photo %}
-    <img src="/images/{{post.photo}}" width="200px"/>
+    <img src="{{ '/images/' | append: post.photo | relative_url }}" width="200px"/>
     {% else %}
-    <img src="/images/ProfileDefault.png" width="200px"/>
+    <img src="{{ '/images/Portrait_Default.png' | relative_url }}" width="200px"/>
     {% endif %}
   </div>
   <div style="margin-left: 2rem;">
